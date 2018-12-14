@@ -27,6 +27,8 @@ Component that allows a user to search for a movie or actor.
 ## User View
 ## Year Movies
 
+***
+
 # Models
 ## OMDBAPI
 Model that connects to a movie database API.
@@ -50,6 +52,9 @@ Model that represents the movie's review
 ## user model
 ## user
 Model that represents a user
+
+
+***
 
 # Services
 ## actor api
