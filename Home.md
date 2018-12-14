@@ -1,0 +1,28 @@
+Welcome to the fanatic-client wiki!
+
+# Components
+## Actor view
+Component for the movie actors. Include bios and movies that actors were featured in.
+## Comedic Movies
+Component for movies that fall under as a comedy.
+## Dramatic Movies
+Component for movies that fall under as a drama.
+## Edit Profile
+Component that allows a user to edit their profile.
+## Favorite Movies
+Component that lists a user's favorite movies.
+## Featured Movies
+## Header
+Component the creates the universal header for the web application.
+## Main View
+Component for the home page of the web application.
+## Movie Review
+Component that allows a user to submit a review for a movie.
+## Popular Movies
+Component that lists movies that are currently popular.
+## Profile View
+Component that allows a user to create an account and log in.
+## Search View
+Component that allows a user to search for a movie or actor.
+## User View
+## Year Movies
