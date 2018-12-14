@@ -50,3 +50,16 @@ Model that represents the movie's review
 ## user model
 ## user
 Model that represents a user
+
+# Services
+## actor api
+Service that allows functionality of the actor component
+## color
+## login
+Service that allows functionality of the login component
+## movie api
+Service that allows functionality of the movie component
+## review api
+Service that allows the functionality of the review component
+## user 
+Service that allows the functionality of the user component
