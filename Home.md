@@ -26,3 +26,27 @@ Component that allows a user to create an account and log in.
 Component that allows a user to search for a movie or actor.
 ## User View
 ## Year Movies
+
+# Models
+## OMDBAPI
+Model that connects to a movie database API.
+## actor
+Model that represents the actor
+## castAPI
+Model that represents that cast of a movie
+## configAPI
+## creditsAPI
+## crewAPI
+## favorite
+Model that represents a user's favorite movies
+## movieAPI
+Model that represents a movie
+## ratingsAPI
+Model that represents the ratings of a movie.
+## review
+Model that represents the movie's review
+## reviewBean
+## reviewCount
+## user model
+## user
+Model that represents a user
